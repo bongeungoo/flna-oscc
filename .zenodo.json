@@ -1,0 +1,32 @@
+{
+  "title": "Data and code for: Filamin A marks a migration-invasion program and promotes tumor cell motility in oral squamous cell carcinoma",
+  "upload_type": "dataset",
+  "description": "Analysis scripts, intermediate tables and source data underlying the figures of the manuscript submitted to Archives of Oral Biology. Includes the single-cell re-analyses (donor-level pseudobulk, copy-number inference, cutoff sensitivity, doublet and stromal-signature exclusion, primary-site subsets), Enrichr output tables, TCGA-HNSCC survival and ssGSEA analyses, uncropped immunoblots with lane densitometry, functional assay measurements, and per-community quality-control metrics. Primary data are public and are identified in README.md rather than re-deposited.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Goo, Bon-Geun",
+      "affiliation": "Department of Oral Pathology, School of Dentistry and Dental Research Institute, Seoul National University, Seoul, Republic of Korea",
+      "orcid": "0009-0003-2654-4495"
+    },
+    {
+      "name": "Hong, Seong-Doo",
+      "affiliation": "Department of Oral Pathology, School of Dentistry and Dental Research Institute, Seoul National University, Seoul, Republic of Korea"
+    },
+    {
+      "name": "Cho, Sung-Dae",
+      "affiliation": "Department of Oral Pathology, School of Dentistry and Dental Research Institute, Seoul National University, Seoul, Republic of Korea"
+    }
+  ],
+  "keywords": [
+    "oral squamous cell carcinoma",
+    "filamin A",
+    "FLNA",
+    "single-cell RNA sequencing",
+    "cell migration",
+    "cell invasion",
+    "focal adhesion",
+    "TCGA"
+  ]
+}
