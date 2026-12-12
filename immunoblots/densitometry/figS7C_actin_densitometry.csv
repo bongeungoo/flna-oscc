@@ -1,0 +1,7 @@
+lane,label,background_corrected_signal,relative_to_mean_of_six_lanes
+1,HSC2 WT,88538.7,1.2715
+2,HSC2 Vector,78590.0,1.1286
+3,HSC2 KO,35541.0,0.5104
+4,Ca9.22 WT,92323.2,1.3259
+5,Ca9.22 Vector,61364.4,0.8813
+6,Ca9.22 KO,61434.4,0.8823

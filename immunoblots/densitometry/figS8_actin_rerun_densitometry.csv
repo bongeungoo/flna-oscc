@@ -1,0 +1,19 @@
+membrane,lane,label,background_corrected_signal,relative_to_mean_of_six_lanes
+actin_rerun1,1,HSC2 WT,129348.8,1.7166
+actin_rerun1,2,HSC2 Vector,69923.3,0.928
+actin_rerun1,3,HSC2 KO,57734.0,0.7662
+actin_rerun1,4,Ca9.22 WT,73904.1,0.9808
+actin_rerun1,5,Ca9.22 Vector,63948.1,0.8487
+actin_rerun1,6,Ca9.22 KO,57251.7,0.7598
+actin_rerun2,1,HSC2 WT,98350.1,1.7974
+actin_rerun2,2,HSC2 Vector,56967.6,1.0411
+actin_rerun2,3,HSC2 KO,43477.6,0.7946
+actin_rerun2,4,Ca9.22 WT,46766.5,0.8547
+actin_rerun2,5,Ca9.22 Vector,43616.2,0.7971
+actin_rerun2,6,Ca9.22 KO,39134.6,0.7152
+actin_rerun3,1,HSC2 WT,92688.6,1.6374
+actin_rerun3,2,HSC2 Vector,58843.1,1.0395
+actin_rerun3,3,HSC2 KO,44973.7,0.7945
+actin_rerun3,4,Ca9.22 WT,53273.3,0.9411
+actin_rerun3,5,Ca9.22 Vector,46425.0,0.8201
+actin_rerun3,6,Ca9.22 KO,43448.0,0.7675

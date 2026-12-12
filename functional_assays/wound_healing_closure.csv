@@ -1,0 +1,13 @@
+cell_line,group,experiment,end_h,closure_pct
+Ca9.22,KO,1,24,47.208
+Ca9.22,KO,2,24,50.948
+Ca9.22,KO,3,24,42.446
+Ca9.22,Vector,1,24,62.222
+Ca9.22,Vector,2,24,69.042
+Ca9.22,Vector,3,24,71.592
+HSC2,KO,1,12,15.36
+HSC2,KO,2,12,22.591
+HSC2,KO,3,12,15.699
+HSC2,Vector,1,12,65.389
+HSC2,Vector,2,12,56.693
+HSC2,Vector,3,12,64.418
