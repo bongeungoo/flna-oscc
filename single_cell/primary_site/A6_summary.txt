@@ -1,0 +1,240 @@
+(2) matched tumor cells per donor:
+group   high  low         site
+sample                        
+HN01    1484  385  Oral cavity
+HN05       1    0  Oral cavity
+HN06      11    4  Oral cavity
+HN07     204  205       Larynx
+HN08     117  241  Oral cavity
+HN09      10   23  Oral cavity
+HN10       8   30  Oral cavity
+HN11      15   37  Oral cavity
+HN12     433  686   Oropharynx
+HN13    1152  946   Oropharynx
+HN14     221  378   Oropharynx
+HN15      22   24  Oral cavity
+HN16     413  603   Oropharynx
+HN17     236  690   Oropharynx
+HN18      96  171   Oropharynx
+(2) matched tumor cells: 8846; oral-cavity donors in data: ['HN01', 'HN05', 'HN06', 'HN08', 'HN09', 'HN10', 'HN11', 'HN15']; non-oral: ['HN07', 'HN12', 'HN13', 'HN14', 'HN16', 'HN17', 'HN18']; oral cells 2412 (high 1668 / low 744)
+
+===== oral_all_matched: 2412 cells (high 1668 / low 744), donors ['HN01', 'HN05', 'HN06', 'HN08', 'HN09', 'HN10', 'HN11', 'HN15'] =====
+(2) oral_all_matched cell-level key genes:
+         log2FC  pct_high  pct_low      P   padj
+gene                                            
+TNC       1.190    87.170   52.554  0.000  0.000
+COL17A1   1.318    83.513   42.608  0.000  0.000
+ITGB4     1.162    82.134   53.629  0.000  0.000
+ITGA3     1.240    69.125   37.097  0.000  0.000
+ITGAV     0.821    38.609   22.581  0.000  0.000
+ITGA6     1.146    89.868   56.317  0.000  0.000
+ITGA5     1.228    31.115   13.306  0.000  0.000
+ITGB1     0.552    83.333   67.742  0.000  0.000
+LAMB3     0.823    79.916   53.360  0.000  0.000
+LAMC2     1.502    71.763   36.694  0.000  0.000
+LAMA3     1.539    56.295   26.344  0.000  0.000
+LAMC1     0.697    25.240   14.113  0.000  0.000
+COL4A1    1.004    33.873   15.591  0.000  0.000
+COL4A2    0.934    33.513   16.129  0.000  0.000
+COL7A1    1.212    71.103   34.409  0.000  0.000
+VCL       1.062    41.727   25.538  0.000  0.000
+TAGLN     1.998    48.261   21.505  0.000  0.000
+CD44      0.749    87.590   63.710  0.000  0.000
+SNAI2     0.705    66.427   38.575  0.000  0.000
+TWIST2    1.002    12.830    6.586  0.000  0.000
+FN1       1.233    73.681   42.608  0.000  0.000
+COL1A1    1.114    65.588   38.172  0.000  0.000
+COL1A2    0.536    26.679   18.145  0.000  0.000
+SPARC     0.855    84.712   52.554  0.000  0.000
+VIM       0.959    90.827   61.022  0.000  0.000
+CDH1     -0.462    21.882   25.134  0.019  0.019
+FLNA     31.563   100.000    0.000  0.000  0.000
+(3) oral_all_matched pseudobulk donors (both groups >= 20 cells): 3 ['HN01', 'HN08', 'HN15']
+(3) oral_all_matched pseudobulk DEG (padj<0.05): up 1 / down 1
+(3) oral_all_matched pseudobulk key genes:
+         log2FoldChange  padj
+TNC               1.226   1.0
+COL17A1           2.087   1.0
+ITGB4             1.117   1.0
+ITGA3             1.729   1.0
+ITGAV             1.107   1.0
+ITGA6             1.259   1.0
+ITGA5             1.972   1.0
+ITGB1             0.423   1.0
+LAMB3             0.947   1.0
+LAMC2             1.071   1.0
+LAMA3             0.985   1.0
+LAMC1             0.111   1.0
+COL4A1            1.209   1.0
+COL4A2            1.573   1.0
+COL7A1            1.648   1.0
+VCL               1.076   1.0
+TAGLN             1.963   1.0
+CD44              0.790   1.0
+SNAI2             1.537   1.0
+TWIST2            1.100   1.0
+FN1               0.429   1.0
+COL1A1           -0.014   1.0
+COL1A2           -0.135   1.0
+SPARC             0.007   1.0
+VIM               0.733   1.0
+CDH1              0.268   1.0
+FLNA             10.722   0.0
+(4) oral_all_matched core adhesion score high−low by donor (positive in 7/7):
+group    high    low  delta
+sample                     
+HN01    0.831  0.627  0.204
+HN05    1.815    NaN    NaN
+HN06    0.438  0.051  0.387
+HN08    0.456  0.155  0.301
+HN09    0.152  0.058  0.094
+HN10    0.171  0.064  0.107
+HN11    0.442  0.180  0.261
+HN15    0.287  0.080  0.207
+
+===== oral_clean: 1373 cells (high 857 / low 516), donors ['HN01', 'HN05', 'HN06', 'HN08', 'HN09', 'HN10', 'HN11', 'HN15'] =====
+(2) oral_clean cell-level key genes:
+         log2FC  pct_high  pct_low      P   padj
+gene                                            
+TNC       1.473    80.163   39.729  0.000  0.000
+COL17A1   1.591    75.613   30.233  0.000  0.000
+ITGB4     1.321    75.146   45.543  0.000  0.000
+ITGA3     1.674    61.844   27.326  0.000  0.000
+ITGAV     0.887    32.439   18.023  0.000  0.000
+ITGA6     1.537    84.831   45.543  0.000  0.000
+ITGA5     1.539    24.854    9.109  0.000  0.000
+ITGB1     0.660    78.530   62.016  0.000  0.000
+LAMB3     1.024    74.446   43.605  0.000  0.000
+LAMC2     1.822    64.177   26.357  0.000  0.000
+LAMA3     2.070    47.491   17.248  0.000  0.000
+LAMC1     0.583    19.837   11.434  0.000  0.000
+COL4A1    1.073    26.371   10.853  0.000  0.000
+COL4A2    1.182    27.538   11.240  0.000  0.000
+COL7A1    1.527    62.194   23.837  0.000  0.000
+VCL       0.900    34.072   22.868  0.000  0.000
+TAGLN     2.141    39.440   15.116  0.000  0.000
+CD44      1.059    82.147   53.295  0.000  0.000
+SNAI2     0.899    57.060   27.326  0.000  0.000
+TWIST2    1.371    10.385    4.264  0.000  0.000
+FN1       1.188    63.127   31.977  0.000  0.000
+COL1A1    1.480    42.590   19.380  0.000  0.000
+COL1A2    0.943     8.051    5.039  0.033  0.033
+SPARC     1.045    75.379   39.729  0.000  0.000
+VIM       1.274    85.764   50.969  0.000  0.000
+CDH1     -0.409    20.303   26.550  0.004  0.004
+FLNA     31.722   100.000    0.000  0.000  0.000
+(3) oral_clean pseudobulk donors (both groups >= 20 cells): 3 ['HN01', 'HN08', 'HN15']
+(3) oral_clean pseudobulk DEG (padj<0.05): up 1 / down 0
+(3) oral_clean pseudobulk key genes:
+         log2FoldChange   padj
+TNC               1.153  1.000
+COL17A1           2.058  1.000
+ITGB4             1.164  1.000
+ITGA3             1.694  1.000
+ITGAV             0.993  1.000
+ITGA6             1.251  1.000
+ITGA5             2.086  1.000
+ITGB1             0.522  1.000
+LAMB3             0.897  1.000
+LAMC2             1.236  1.000
+LAMA3             1.275  1.000
+LAMC1             0.114  1.000
+COL4A1            0.801  1.000
+COL4A2            1.433  1.000
+COL7A1            1.472  1.000
+VCL               0.503  1.000
+TAGLN             2.074  0.127
+CD44              0.988  1.000
+SNAI2             1.305  1.000
+TWIST2            1.006  1.000
+FN1               0.587  1.000
+COL1A1            0.152  1.000
+COL1A2           -0.270  1.000
+SPARC            -0.349  1.000
+VIM               1.175  1.000
+CDH1              0.202  1.000
+FLNA             10.123  0.000
+(4) oral_clean core adhesion score high−low by donor (positive in 7/7):
+group    high    low  delta
+sample                     
+HN01    0.786  0.589  0.198
+HN05    1.815    NaN    NaN
+HN06    0.438  0.068  0.370
+HN08    0.451  0.158  0.293
+HN09    0.152  0.055  0.097
+HN10    0.171  0.064  0.107
+HN11    0.459  0.180  0.279
+HN15    0.284  0.085  0.199
+
+===== nonoral_all_matched: 6434 cells (high 2755 / low 3679), donors ['HN07', 'HN12', 'HN13', 'HN14', 'HN16', 'HN17', 'HN18'] =====
+(2) nonoral_all_matched cell-level key genes:
+         log2FC  pct_high  pct_low      P   padj
+gene                                            
+TNC       1.694    25.590   12.531  0.000  0.000
+COL17A1   1.188    45.880   25.958  0.000  0.000
+ITGB4     0.757    57.495   43.381  0.000  0.000
+ITGA3     1.026    32.305   18.048  0.000  0.000
+ITGAV     0.878    44.900   29.736  0.000  0.000
+ITGA6     0.600    45.445   36.314  0.000  0.000
+ITGA5     1.502     3.848    2.501  0.002  0.002
+ITGB1     0.234    64.428   61.457  0.000  0.000
+LAMB3     0.578    54.701   41.017  0.000  0.000
+LAMC2     1.124    36.152   26.121  0.000  0.000
+LAMA3     0.968    23.956   14.569  0.000  0.000
+LAMC1     0.797    18.149   12.558  0.000  0.000
+COL4A1    1.177    16.007    8.046  0.000  0.000
+COL4A2    1.088    20.980   10.084  0.000  0.000
+COL7A1    1.075    31.216   16.608  0.000  0.000
+VCL       0.514    24.682   20.196  0.000  0.000
+TAGLN     1.152     2.541    1.332  0.000  0.001
+CD44      0.539    56.334   50.938  0.000  0.000
+SNAI2     0.136    23.339   20.658  0.013  0.015
+TWIST2    0.978     1.125    0.707  0.075  0.084
+FN1       0.087     2.759    3.126  0.400  0.415
+COL1A1    1.083     7.768    5.926  0.003  0.004
+COL1A2    0.619     2.940    2.338  0.128  0.138
+SPARC     1.046     8.820    5.409  0.000  0.000
+VIM       0.365    10.672   10.329  0.568  0.568
+CDH1     -0.067    33.866   37.401  0.011  0.014
+FLNA     31.167   100.000    0.000  0.000  0.000
+(3) nonoral_all_matched pseudobulk donors (both groups >= 20 cells): 7 ['HN07', 'HN12', 'HN13', 'HN14', 'HN16', 'HN17', 'HN18']
+(3) nonoral_all_matched pseudobulk DEG (padj<0.05): up 178 / down 501
+(3) nonoral_all_matched pseudobulk key genes:
+         log2FoldChange   padj
+TNC               1.487  0.000
+COL17A1           1.140  0.000
+ITGB4             0.479  0.005
+ITGA3             1.049  0.002
+ITGAV             0.634  0.000
+ITGA6             0.349  0.289
+ITGA5             0.752  0.115
+ITGB1             0.201  0.373
+LAMB3             0.603  0.004
+LAMC2             0.579  0.130
+LAMA3             0.892  0.001
+LAMC1             0.674  0.001
+COL4A1            0.974  0.185
+COL4A2            0.933  0.021
+COL7A1            1.014  0.000
+VCL               0.335  0.109
+TAGLN             1.011  0.289
+CD44              0.198  0.210
+SNAI2             0.238  0.352
+TWIST2            0.990    NaN
+FN1              -0.093  0.910
+COL1A1            0.365  0.496
+COL1A2            0.202  0.900
+SPARC             1.319  0.149
+VIM               0.453  0.047
+CDH1             -0.068  0.827
+FLNA             11.990  0.000
+(4) nonoral_all_matched core adhesion score high−low by donor (positive in 7/7):
+group    high    low  delta
+sample                     
+HN07    0.529  0.240  0.290
+HN12    0.372  0.246  0.127
+HN13    0.340  0.266  0.073
+HN14    0.181  0.115  0.065
+HN16    0.330  0.175  0.155
+HN17    0.176  0.073  0.104
+HN18    0.422  0.243  0.179

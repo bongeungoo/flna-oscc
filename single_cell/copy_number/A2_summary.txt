@@ -1,0 +1,90 @@
+genes with genomic position on chr1-22: 18724/25005
+reference lineages: ['Fibroblast', 'Endothelial', 'T_cell', 'Macrophage', 'Pericyte', 'pDC', 'Skeletal_muscle', 'B_cell', 'Plasma']
+cnv_score: reference median 0.0072 (99th pct = 0.0176); tumor median 0.0130
+annotated tumor cells CNV-positive (> ref 99th pct): 1772/13897 = 0.128
+CNV-positive fraction by FLNA group: {'NA': nan, 'high': 0.096, 'low': 0.152}
+CNV-positive fraction by donor (tumor cells):
+         mean  size
+sample             
+HN01    0.056  2890
+HN05    0.000     2
+HN06    0.069    29
+HN07    0.069   853
+HN08    0.013   616
+HN09    0.060    67
+HN10    0.000    90
+HN11    0.073   109
+HN12    0.212  1735
+HN13    0.087  3247
+HN14    0.118   968
+HN15    0.037    82
+HN16    0.298  1477
+HN17    0.168  1318
+HN18    0.244   414
+CNV-positive fraction in each non-tumor lineage (false-positive check):
+lineage
+B_cell             0.000
+Endothelial        0.021
+Fibroblast         0.010
+Macrophage         0.000
+Pericyte           0.001
+Plasma             0.000
+Skeletal_muscle    0.016
+T_cell             0.004
+Tumor                NaN
+pDC                0.004
+CNV clusters (n, tumor fraction, median score):
+               n  tumor_frac  cnv_score
+cnv_leiden                             
+15           938       0.988      0.018
+12           399       0.997      0.016
+7           1488       0.995      0.015
+11           891       1.000      0.014
+13          3216       0.997      0.014
+14          1246       0.997      0.014
+10           788       0.982      0.012
+5           2601       0.017      0.011
+6           2914       0.982      0.011
+4           2048       0.000      0.010
+9           2034       0.974      0.010
+3           7796       0.002      0.008
+0           3669       0.007      0.007
+1            768       0.023      0.007
+8           2051       0.002      0.006
+CNV-positive tumor cells 1772 (high 587, low 1185); matched 1168; DEGs up 262, down 158
+key genes — original vs CNV-positive-only:
+         log2FC_orig  padj_orig  log2FC_cnvpos  padj_cnvpos
+gene                                                       
+TNC            2.306        0.0          2.054        0.000
+COL17A1        1.754        0.0          1.386        0.000
+ITGB4          1.186        0.0          1.442        0.000
+ITGA3          1.549        0.0          1.722        0.000
+ITGAV          0.798        0.0          0.541        0.229
+LAMB3          1.021        0.0          0.988        0.000
+LAMC1          0.831        0.0          0.689        0.767
+COL4A1         1.375        0.0          1.613        0.048
+COL4A2         1.251        0.0          0.982        0.078
+COL7A1         1.654        0.0          1.513        0.000
+VCL            0.789        0.0          0.566        0.898
+TAGLN          2.630        0.0          2.136        1.000
+ITGA6          1.444        0.0          1.687        0.000
+ITGA5          1.950        0.0          2.515        0.383
+LAMC2          1.515        0.0          1.390        0.000
+LAMA3          1.568        0.0          1.846        0.000
+CD44           0.895        0.0          1.009        0.000
+SNAI2          0.981        0.0          0.831        0.036
+FN1            2.260        0.0          3.002        0.006
+COL1A1         1.855        0.0          2.506        0.017
+COL1A2         1.340        0.0          1.313        1.000
+VIM            2.090        0.0          1.960        0.001
+CDH1          -0.343        0.0         -0.124        1.000
+KEGG top8 (CNV-positive cells, up genes):
+                                       Term Overlap  Adjusted P-value
+                   ECM-receptor interaction   16/88      5.900217e-12
+                             Focal adhesion  21/201      2.448953e-11
+             Human papillomavirus infection  21/331      1.966756e-07
+                 PI3K-Akt signaling pathway  20/354      2.401635e-06
+Protein processing in endoplasmic reticulum  14/171      2.401635e-06
+                                  Phagosome  13/152      3.584100e-06
+                    Proteoglycans in cancer  14/205      1.605707e-05
+           Protein digestion and absorption  10/103      2.525344e-05

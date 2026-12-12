@@ -1,0 +1,68 @@
+(a) per-donor Spearman: FLNA (continuous, zeros included) vs core adhesion score
+       n_cells  rho_all  rho_depth_adjusted  rho_within_detected
+donor                                                           
+HN13      3247    0.180               0.218                0.318
+HN01      2890    0.358               0.365                0.412
+HN12      1735    0.161               0.198                0.455
+HN16      1477    0.326               0.327                0.361
+HN17      1318    0.107               0.224                0.444
+HN14       968    0.143               0.194                0.328
+HN07       853    0.547               0.501                0.466
+HN08       616    0.505               0.571                0.627
+HN18       414    0.244               0.262                0.430
+HN11       109    0.368               0.290                  NaN
+(a) weighted mean rho (Fisher z): all cells 0.268; depth-adjusted 0.297; within detected cells only 0.403; donors with rho>0: 10/10 (depth-adjusted 10/10)
+(a) pooled all tumor cells: rho 0.422; depth-adjusted 0.447
+(b) detected_vs_undetected (original): matched cells 8846; DEGs up 2313, down 1111
+(b) median split within detected: matched cells 3626; DEGs up 1142, down 909
+(b) top vs bottom tertile within detected: matched cells 1808; DEGs up 1255, down 1071
+(b) key genes across definitions:
+         log2FC | detected_vs_undetected (original)  padj | detected_vs_undetected (original)  log2FC | median split within detected  padj | median split within detected  log2FC | top vs bottom tertile within detected  padj | top vs bottom tertile within detected
+names                                                                                                                                                                                                                                                                  
+TNC                                           2.395                                       0.0                                  1.556                                0.000                                           2.062                                         0.000
+COL17A1                                       1.728                                       0.0                                  1.142                                0.000                                           1.506                                         0.000
+ITGB4                                         1.178                                       0.0                                  0.951                                0.000                                           1.254                                         0.000
+ITGA3                                         1.569                                       0.0                                  1.062                                0.000                                           1.402                                         0.000
+ITGAV                                         0.766                                       0.0                                  0.373                                0.000                                           0.523                                         0.000
+LAMB3                                         1.021                                       0.0                                  0.824                                0.000                                           1.098                                         0.000
+LAMC1                                         0.801                                       0.0                                  0.541                                0.000                                           0.615                                         0.001
+COL4A1                                        1.408                                       0.0                                  0.815                                0.000                                           1.226                                         0.000
+COL4A2                                        1.235                                       0.0                                  0.806                                0.000                                           1.138                                         0.000
+COL7A1                                        1.659                                       0.0                                  0.868                                0.000                                           1.117                                         0.000
+VCL                                           0.795                                       0.0                                  0.477                                0.000                                           0.562                                         0.000
+TAGLN                                         2.684                                       0.0                                  1.790                                0.000                                           2.203                                         0.000
+ITGA6                                         1.497                                       0.0                                  1.105                                0.000                                           1.503                                         0.000
+ITGA5                                         1.798                                       0.0                                  1.194                                0.000                                           1.740                                         0.000
+LAMC2                                         1.525                                       0.0                                  1.336                                0.000                                           1.816                                         0.000
+LAMA3                                         1.497                                       0.0                                  1.198                                0.000                                           1.518                                         0.000
+CD44                                          0.896                                       0.0                                  0.649                                0.000                                           0.836                                         0.000
+SNAI2                                         1.037                                       0.0                                  0.657                                0.000                                           0.880                                         0.000
+FN1                                           2.338                                       0.0                                  1.539                                0.000                                           2.019                                         0.000
+COL1A1                                        1.855                                       0.0                                  1.208                                0.000                                           1.573                                         0.000
+VIM                                           2.065                                       0.0                                  1.516                                0.000                                           2.068                                         0.000
+CDH1                                         -0.347                                       0.0                                 -0.343                                0.019                                          -0.242                                         0.501
+(c) per-donor depth-adjusted Spearman of each key gene with continuous FLNA:
+         mean_rho_depth_adj  donors_rho_gt_0  n_donors
+gene                                                  
+TNC                   0.300                9        10
+COL17A1               0.363                9        10
+ITGB4                 0.247               10        10
+ITGA3                 0.356               10        10
+ITGAV                 0.252               10        10
+LAMB3                 0.208                9        10
+LAMC1                 0.263               10        10
+COL4A1                0.305               10        10
+COL4A2                0.213                9        10
+COL7A1                0.368               10        10
+VCL                   0.250               10        10
+TAGLN                 0.232                9        10
+ITGA6                 0.293               10        10
+ITGA5                 0.309               10        10
+LAMC2                 0.280               10        10
+LAMA3                 0.328               10        10
+CD44                  0.178               10        10
+SNAI2                 0.254                9        10
+FN1                   0.170                7        10
+COL1A1                0.251               10        10
+VIM                   0.226                9        10
+CDH1                  0.090                9        10

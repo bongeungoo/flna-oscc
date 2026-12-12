@@ -1,0 +1,19 @@
+donor,sex,age_group,smoking,disease_site,T_stage,N_stage,HPV_p16
+HN01,M,70-79,Yes,Oral cavity,T4A,N2B,Neg
+HN02,F,60-69,No,Oral cavity,T3,N2a,Neg
+HN03,M,80-89,No,Oral cavity,T4a,N0,Neg
+HN04,M,50-59,Yes,Oral cavity,T3,N1,Neg
+HN05,F,50-59,Yes,Oral cavity,T3,N3b,Neg
+HN06,M,30-39,Yes,Oral cavity,T3,N0,Neg
+HN07,M,60-69,Yes,Larynx,T3,N0,Neg
+HN08,F,70-79,Yes,Oral cavity,T1,N0,Neg
+HN09,F,70-79,Yes,Oral cavity,T3,N2B,Neg
+HN10,M,50-59,No,Oral cavity,T3,N0,Neg
+HN11,M,80-89,No,Oral cavity,T2,N0,Neg
+HN12,M,50-59,Yes,Oropharynx,T2,N1,Pos
+HN13,M,70-79,No,Oropharynx,T2,N0,Pos
+HN14,M,50-59,Yes,Oropharynx,T1,N1,Pos
+HN15,F,60-69,Yes,Oral cavity,T2,N0,Neg
+HN16,M,40-49,Yes,Oropharynx,T2,N1,Pos
+HN17,M,50-59,Yes,Oropharynx,T1,N1,Pos
+HN18,M,50-59,Yes,Oropharynx,T2,N2,Pos

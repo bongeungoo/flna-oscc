@@ -1,0 +1,103 @@
+(1) Scrublet: predicted doublets among all cells 206/39067; among tumor cells 61/13897
+(1) tumor doublet rate by FLNA group: {'high': 0.0069, 'low': 0.0024}
+(2) tumor cells with >=2 of COL1A1/COL1A2/DCN/LUM detected: 2114 / 13897
+stromal_coexpr   False   True 
+FLNA_group                    
+high            0.7194  0.2806
+low             0.9482  0.0518
+(2) n stromal markers detected, by group (mean): {'high': 0.937, 'low': 0.263}
+(3) clean tumor cells: 11754 (removed 2143); high 4367, low 7387
+(3a) clean matched cells 7520; cell-level DEGs: up 2027, down 801
+(3b) clean pseudobulk (10 donors): DEGs up 341, down 526
+(3) key genes — original cell-level vs clean cell-level vs clean pseudobulk:
+         log2FC_cell_orig  padj_cell_orig  log2FC_clean  padj_clean  log2FC_pb_clean  padj_pb_clean
+gene                                                                                               
+FN1                 2.260           0.000         1.939       0.000           -0.242          0.675
+COL1A1              1.855           0.000         1.507       0.000           -0.064          0.873
+COL1A2              1.340           0.000         0.628       1.000           -1.011          0.087
+SPARC               2.058           0.000         1.837       0.000            0.418          0.439
+DCN                 0.779           0.001         0.131       1.000           -0.305          0.592
+LUM                 0.876           0.000         0.210       1.000           -0.073          0.925
+POSTN               1.148           1.000         0.666       1.000           -0.389            NaN
+THBS2               2.308           0.000         2.357       0.000            0.130          0.867
+VIM                 2.090           0.000         1.765       0.000            0.394          0.561
+TNC                 2.306           0.000         2.030       0.000            1.172          0.000
+COL17A1             1.754           0.000         1.582       0.000            1.011          0.031
+ITGB4               1.186           0.000         1.082       0.000            0.520          0.006
+ITGA3               1.549           0.000         1.544       0.000            1.032          0.000
+ITGA6               1.444           0.000         1.222       0.000            0.605          0.113
+ITGAV               0.798           0.000         0.809       0.000            0.545          0.001
+ITGA5               1.950           0.000         1.713       0.000            0.804          0.074
+LAMC2               1.515           0.000         1.257       0.000            0.647          0.192
+LAMB3               1.021           0.000         0.912       0.000            0.538          0.049
+LAMA3               1.568           0.000         1.442       0.000            0.823          0.065
+LAMC1               0.831           0.000         0.852       0.000            0.590          0.002
+COL4A1              1.375           0.000         1.248       0.000            0.815          0.045
+COL4A2              1.251           0.000         1.199       0.000            0.963          0.006
+COL7A1              1.654           0.000         1.523       0.000            0.910          0.018
+VCL                 0.789           0.000         0.635       0.000            0.359          0.029
+CD44                0.895           0.000         0.791       0.000            0.395          0.164
+TAGLN               2.630           0.000         2.319       0.000            1.352          0.017
+SNAI2               0.981           0.000         0.702       0.000            0.458          0.183
+TWIST2              1.713           0.012         1.683       0.479            0.467            NaN
+CDH1               -0.343           0.000        -0.258       0.003           -0.106          0.639
+(3c) clean_cell_up (2027 genes) KEGG_2021_Human: top5
+                                       Term Overlap  Adjusted P-value
+                             Focal adhesion  59/201      6.613506e-12
+                   ECM-receptor interaction   31/88      3.186012e-08
+Protein processing in endoplasmic reticulum  46/171      4.049632e-08
+               Epstein-Barr virus infection  51/202      4.064425e-08
+                                 Cell cycle  36/124      2.084271e-07
+   selected terms:
+                            Term Overlap  Adjusted P-value
+                  Focal adhesion  59/201      6.613506e-12
+        ECM-receptor interaction   31/88      3.186012e-08
+                      Cell cycle  36/124      2.084271e-07
+Regulation of actin cytoskeleton  48/218      6.657274e-06
+(3c) clean_cell_up (2027 genes) GO_Biological_Process_2023: top5
+                                                                  Term Overlap  Adjusted P-value
+Microtubule Cytoskeleton Organization Involved In Mitosis (GO:1902850)   32/59      1.663670e-13
+                          Regulation Of Apoptotic Process (GO:0042981) 141/705      2.657242e-12
+                                           RNA Processing (GO:0006396)  57/183      4.923660e-12
+                             Mitotic Spindle Organization (GO:0007052)   35/85      7.340495e-11
+                             Regulation Of Cell Migration (GO:0030334)  89/434      4.842709e-08
+   selected terms:
+                                                                  Term Overlap  Adjusted P-value
+                             Regulation Of Cell Migration (GO:0030334)  89/434      4.842709e-08
+                         Regulation Of Cell Cycle Process (GO:0010564)  38/130      4.051482e-07
+                    Positive Regulation Of Cell Migration (GO:0030335)  60/272      1.343997e-06
+                Positive Regulation Of Cell Cycle Process (GO:0090068)  34/118      2.492911e-06
+                    Negative Regulation Of Cell Migration (GO:0030336)  39/163      2.603254e-05
+                        Extracellular Matrix Organization (GO:0030198)  40/176      6.070855e-05
+        Regulation Of Mitotic Cell Cycle Phase Transition (GO:1901990)   25/86      6.181880e-05
+Regulation Of Metaphase/Anaphase Transition Of Cell Cycle (GO:1902099)   14/32      7.005510e-05
+(3c) clean_pb_up (341 genes) KEGG_2021_Human: top5
+                                   Term Overlap  Adjusted P-value
+                             Cell cycle  15/124      7.536409e-07
+Progesterone-mediated oocyte maturation  12/100      1.567836e-05
+               ECM-receptor interaction   11/88      1.754766e-05
+                         Oocyte meiosis  13/129      1.754766e-05
+                         Focal adhesion  16/201      1.754766e-05
+   selected terms:
+                            Term Overlap  Adjusted P-value
+                      Cell cycle  15/124      7.536409e-07
+        ECM-receptor interaction   11/88      1.754766e-05
+                  Focal adhesion  16/201      1.754766e-05
+Regulation of actin cytoskeleton  13/218      3.284979e-03
+(3c) clean_pb_up (341 genes) GO_Biological_Process_2023: top5
+                                                                  Term Overlap  Adjusted P-value
+                     Mitotic Sister Chromatid Segregation (GO:0000070)  25/111      6.233092e-18
+                             Mitotic Spindle Organization (GO:0007052)   19/85      2.284400e-13
+                Positive Regulation Of Cell Cycle Process (GO:0090068)  19/118      8.877271e-11
+Microtubule Cytoskeleton Organization Involved In Mitosis (GO:1902850)   14/59      4.350937e-10
+                      Mitotic Metaphase Plate Congression (GO:0007080)   12/50      1.314341e-08
+   selected terms:
+                                                                     Term Overlap  Adjusted P-value
+                   Positive Regulation Of Cell Cycle Process (GO:0090068)  19/118      8.877271e-11
+                         Mitotic Cell Cycle Phase Transition (GO:0044772)  15/111      1.105402e-07
+                            Regulation Of Cell Cycle Process (GO:0010564)  16/130      1.125363e-07
+                            Regulation Of Mitotic Cell Cycle (GO:0007346)  15/125      4.754505e-07
+  Positive Regulation Of Mitotic Cell Cycle Phase Transition (GO:1901992)   11/63      9.625442e-07
+Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint (GO:0090266)    6/17      2.195225e-05
+                            Cell Cycle G2/M Phase Transition (GO:0044839)    8/40      2.458930e-05
+         Regulation Of G2/M Transition Of Mitotic Cell Cycle (GO:0010389)    7/35      1.138794e-04
